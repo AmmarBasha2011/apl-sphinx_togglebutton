@@ -1,0 +1,20 @@
+{
+  "name": "sphinx_togglebutton",
+  "package": "sphinx-togglebutton",
+  "version": "1.0.0",
+  "title": "مكتبة sphinx_togglebutton للغة APL",
+  "description": "مكتبة sphinx_togglebutton للغة APL. كلمات عربية للغة APL تلف حزمة sphinx_togglebutton.",
+  "entry": "sphinx_togglebutton_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sphinx-togglebutton"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sphinx_togglebutton"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sphinx_togglebutton"
+}
